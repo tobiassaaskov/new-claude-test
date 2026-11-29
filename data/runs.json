@@ -1,6 +1,15 @@
 {
   "runs": [
     {
+      "started_at": "2026-11-29T15:28:53+00:00",
+      "brief_version": "bdf85e79",
+      "errors": [
+        "ANTHROPIC_API_KEY is not set, so Claude did not search. Add it under Settings > Secrets and variables > Actions.",
+        "BODACC: HTTPError: HTTP Error 429: Too Many Requests"
+      ],
+      "finished_at": "2026-11-29T15:28:54+00:00"
+    },
+    {
       "started_at": "2026-11-28T15:27:24+00:00",
       "brief_version": "bdf85e79",
       "errors": [
