@@ -1,6 +1,66 @@
 {
   "signals": [
     {
+      "id": "A20260230550",
+      "date": "2026-11-30",
+      "kind": "sale",
+      "family": "Ventes et cessions",
+      "notice": "Avis initial",
+      "company": "MTMO, MORILAS",
+      "town": "Lalinde",
+      "postcode": "24150",
+      "departement": "Dordogne",
+      "activity": "gérance d'un débit de tabac, bar, restaurant, hôtel, fdj, articles fumeurs, dépôt de journaux, relais colis",
+      "judgment": "",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20260230550",
+      "first_seen": "2026-11-30"
+    },
+    {
+      "id": "A20260230444",
+      "date": "2026-11-30",
+      "kind": "sale",
+      "family": "Ventes et cessions",
+      "notice": "Avis initial",
+      "company": "DOMAINE DU LAC DE SOURSAC",
+      "town": "Soursac",
+      "postcode": "19550",
+      "departement": "Corrèze",
+      "activity": "l'acquisition, la détention, la mise en valeur, l'administration, la gestion et l'exploitation commerciale d'un établissement d'hôtellerie de plein air et de tout ensemble d'hébergements touristiques meublés (emplacements de camping, mobil-homes, chalets, lodges, bungalows, gîtes et autres logements",
+      "judgment": "",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20260230444",
+      "first_seen": "2026-11-30"
+    },
+    {
+      "id": "A202602303042",
+      "date": "2026-11-30",
+      "kind": "sale",
+      "family": "Ventes et cessions",
+      "notice": "Avis initial",
+      "company": "AIREL GROUP, KER GWENN",
+      "town": "La Valette-du-Var, Barbâtre",
+      "postcode": "83160, 85630",
+      "departement": "Vendée",
+      "activity": "Hôtel",
+      "judgment": "",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602303042",
+      "first_seen": "2026-11-30"
+    },
+    {
+      "id": "A202602292217",
+      "date": "2026-11-29",
+      "kind": "sale",
+      "family": "Ventes et cessions",
+      "notice": "Avis initial",
+      "company": "LA GUINGUETTE DES PUCES, CHERIF, Claude",
+      "town": "Levallois-Perret, Saint-Ouen-sur-Seine",
+      "postcode": "92300, 93400",
+      "departement": "Seine-Saint-Denis",
+      "activity": "café, hôtel, restaurant.",
+      "judgment": "",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602292217",
+      "first_seen": "2026-11-30"
+    },
+    {
       "id": "A202602281505",
       "date": "2026-11-27",
       "kind": "sale",
@@ -3436,5 +3496,5 @@
       "first_seen": "2026-10-02"
     }
   ],
-  "updated_at": "2026-11-29T15:28:54+00:00"
+  "updated_at": "2026-11-30T19:03:30+00:00"
 }
