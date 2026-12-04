@@ -1,6 +1,81 @@
 {
   "signals": [
     {
+      "id": "A202602332803",
+      "date": "2026-12-04",
+      "kind": "insolvency",
+      "family": "Procédures collectives",
+      "notice": "Avis initial",
+      "company": "HOTEL MARMELADE",
+      "town": "Les Deux Alpes",
+      "postcode": "38520",
+      "departement": "Isère",
+      "activity": "",
+      "judgment": "Jugement d'ouverture d'une procédure de redressement judiciaire",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602332803",
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "A20260233941",
+      "date": "2026-12-04",
+      "kind": "sale",
+      "family": "Ventes et cessions",
+      "notice": "Avis initial",
+      "company": "M&DC Group, AUBEL, Anne-Lise, GARDEL",
+      "town": "Reims",
+      "postcode": "51100",
+      "departement": "Marne",
+      "activity": "Restauration hôtellerie",
+      "judgment": "",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20260233941",
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "A202602332707",
+      "date": "2026-12-04",
+      "kind": "insolvency",
+      "family": "Procédures collectives",
+      "notice": "Avis initial",
+      "company": "HOTEL RESTAURANT DU PORT",
+      "town": "Plobannalec-Lesconil",
+      "postcode": "29740",
+      "departement": "Finistère",
+      "activity": "",
+      "judgment": "Autre jugement et ordonnance",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602332707",
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "A202602332613",
+      "date": "2026-12-04",
+      "kind": "insolvency",
+      "family": "Procédures collectives",
+      "notice": "Avis initial",
+      "company": "LE SULLY HOTEL RESTAURANT",
+      "town": "Saint-saud-Lacoussière",
+      "postcode": "24470",
+      "departement": "Dordogne",
+      "activity": "",
+      "judgment": "Jugement d'ouverture d'une procédure de redressement judiciaire",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602332613",
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "A202602332946",
+      "date": "2026-12-04",
+      "kind": "insolvency",
+      "family": "Procédures collectives",
+      "notice": "Avis initial",
+      "company": "SARL L'HÔTEL L'ASTRÉE",
+      "town": "Feurs",
+      "postcode": "42110",
+      "departement": "Loire",
+      "activity": "",
+      "judgment": "Jugement de clôture pour insuffisance d'actif",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602332946",
+      "first_seen": "2026-12-04"
+    },
+    {
       "id": "A202602322118",
       "date": "2026-12-03",
       "kind": "sale",
@@ -3661,5 +3736,5 @@
       "first_seen": "2026-10-02"
     }
   ],
-  "updated_at": "2026-12-03T07:06:27+00:00"
+  "updated_at": "2026-12-04T14:44:55+00:00"
 }
