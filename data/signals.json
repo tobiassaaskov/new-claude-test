@@ -1,6 +1,66 @@
 {
   "signals": [
     {
+      "id": "A202602342382",
+      "date": "2026-12-06",
+      "kind": "insolvency",
+      "family": "Procédures collectives",
+      "notice": "Avis initial",
+      "company": "MARNAC HOTEL",
+      "town": "Rocamadour",
+      "postcode": "46500",
+      "departement": "Lot",
+      "activity": "",
+      "judgment": "Dépôt de l'état des créances",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602342382",
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "A202602342612",
+      "date": "2026-12-06",
+      "kind": "insolvency",
+      "family": "Procédures collectives",
+      "notice": "Avis initial",
+      "company": "Hôtel Ronchamp 2021",
+      "town": "Ronchamp",
+      "postcode": "70250",
+      "departement": "Haute-Saône",
+      "activity": "",
+      "judgment": "Dépôt de l'état des créances",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602342612",
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "A202602341157",
+      "date": "2026-12-06",
+      "kind": "sale",
+      "family": "Ventes et cessions",
+      "notice": "Avis initial",
+      "company": "THOMAS GEORGE, THOMAS GEORGE LIMITED",
+      "town": "Chamonix-Mont-Blanc, Morzine",
+      "postcode": "74400, 74110",
+      "departement": "Haute-Savoie",
+      "activity": "La location meublée avec services para-hôteliers sans vente de boissons alcoolisées",
+      "judgment": "",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602341157",
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "A20260234811",
+      "date": "2026-12-06",
+      "kind": "sale",
+      "family": "Ventes et cessions",
+      "notice": "Avis initial",
+      "company": "SOCIETE POUR L'ACCUEIL ET LE TOURISME, LEROY, Christine Michelle, GAULOIS",
+      "town": "Le Mont-Saint-Michel",
+      "postcode": "50170",
+      "departement": "Manche",
+      "activity": "fonds de commerce d'hôtellerie-restauration exploité sous l'enseigne hôtel de la croix blanche et bellevue.",
+      "judgment": "",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20260234811",
+      "first_seen": "2026-12-06"
+    },
+    {
       "id": "A202602332803",
       "date": "2026-12-04",
       "kind": "insolvency",
@@ -3736,5 +3796,5 @@
       "first_seen": "2026-10-02"
     }
   ],
-  "updated_at": "2026-12-05T15:32:51+00:00"
+  "updated_at": "2026-12-06T15:35:59+00:00"
 }
