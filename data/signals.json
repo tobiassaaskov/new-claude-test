@@ -1,6 +1,66 @@
 {
   "signals": [
     {
+      "id": "A202602354210",
+      "date": "2026-12-08",
+      "kind": "insolvency",
+      "family": "Procédures collectives",
+      "notice": "Avis initial",
+      "company": "EXPERTISE HOTEL",
+      "town": "Paris",
+      "postcode": "75017",
+      "departement": "Paris",
+      "activity": "",
+      "judgment": "Jugement de clôture pour insuffisance d'actif",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602354210",
+      "first_seen": "2026-12-08"
+    },
+    {
+      "id": "A202602352799",
+      "date": "2026-12-08",
+      "kind": "sale",
+      "family": "Ventes et cessions",
+      "notice": "Avis initial",
+      "company": "IDESEA, L'EOLIENNE",
+      "town": "Bois-Guillaume, Rouxmesnil-Bouteilles",
+      "postcode": "76230, 76370",
+      "departement": "Seine-Maritime",
+      "activity": "restauration traditionnelle hôtellerie service traiteur organisation de séminaires",
+      "judgment": "",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602352799",
+      "first_seen": "2026-12-08"
+    },
+    {
+      "id": "A202602354026",
+      "date": "2026-12-08",
+      "kind": "insolvency",
+      "family": "Procédures collectives",
+      "notice": "Avis initial",
+      "company": "L.Y.M HOTEL",
+      "town": "Vitry-le-François",
+      "postcode": "51300",
+      "departement": "Marne",
+      "activity": "",
+      "judgment": "Jugement de conversion en liquidation judiciaire",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602354026",
+      "first_seen": "2026-12-08"
+    },
+    {
+      "id": "A202602352473",
+      "date": "2026-12-08",
+      "kind": "sale",
+      "family": "Ventes et cessions",
+      "notice": "Avis initial",
+      "company": "PARIS PELLEPORT, PELLEPORT",
+      "town": "Paris",
+      "postcode": "75020",
+      "departement": "Paris",
+      "activity": "L'exploitation de tous fonds de commerce d'hôtel, restauration rapide, activité de location de meublés professionnels",
+      "judgment": "",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602352473",
+      "first_seen": "2026-12-08"
+    },
+    {
       "id": "A202602342382",
       "date": "2026-12-06",
       "kind": "insolvency",
@@ -3796,5 +3856,5 @@
       "first_seen": "2026-10-02"
     }
   ],
-  "updated_at": "2026-12-07T19:08:54+00:00"
+  "updated_at": "2026-12-08T18:14:31+00:00"
 }
