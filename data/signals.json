@@ -1,6 +1,51 @@
 {
   "signals": [
     {
+      "id": "A202602373261",
+      "date": "2026-12-10",
+      "kind": "insolvency",
+      "family": "Procédures collectives",
+      "notice": "Avis initial",
+      "company": "VERT HOTEL IMMO",
+      "town": "Avignon",
+      "postcode": "84000",
+      "departement": "Vaucluse",
+      "activity": "",
+      "judgment": "Dépôt de l'état des créances",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602373261",
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "A202602371191",
+      "date": "2026-12-10",
+      "kind": "sale",
+      "family": "Ventes et cessions",
+      "notice": "Avis initial",
+      "company": "HOTEL KAPA GORRY, SARRAN, Eric",
+      "town": "Saint-Jean-de-Luz",
+      "postcode": "64500",
+      "departement": "Pyrénées-Atlantiques",
+      "activity": "exploitation d'un hôtel bar (licence iv) restaurant",
+      "judgment": "",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602371191",
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "A20260237576",
+      "date": "2026-12-10",
+      "kind": "sale",
+      "family": "Ventes et cessions",
+      "notice": "Avis initial",
+      "company": "LES DOUX SECRETS D'HELENE, INDIGO",
+      "town": "Bordeaux, La Sauve",
+      "postcode": "33000, 33670",
+      "departement": "Gironde",
+      "activity": "restauration - hébergement hôtelier",
+      "judgment": "",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20260237576",
+      "first_seen": "2026-12-10"
+    },
+    {
       "id": "A202602354210",
       "date": "2026-12-08",
       "kind": "insolvency",
@@ -3856,5 +3901,5 @@
       "first_seen": "2026-10-02"
     }
   ],
-  "updated_at": "2026-12-09T20:48:05+00:00"
+  "updated_at": "2026-12-10T22:32:21+00:00"
 }
