@@ -1,6 +1,51 @@
 {
   "signals": [
     {
+      "id": "A20260238273",
+      "date": "2026-12-11",
+      "kind": "sale",
+      "family": "Ventes et cessions",
+      "notice": "Avis initial",
+      "company": "NAYA, LA PETILLANTE",
+      "town": "Meschers-sur-Gironde",
+      "postcode": "17132",
+      "departement": "Charente-Maritime",
+      "activity": "hôtellerie de plein air, comportant snacking et épicerie",
+      "judgment": "",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20260238273",
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "A202602382020",
+      "date": "2026-12-11",
+      "kind": "sale",
+      "family": "Ventes et cessions",
+      "notice": "Avis initial",
+      "company": "LA PERLE OCEANE, CAMPING LE SABLE D'OR",
+      "town": "Les Sables-d'Olonne, La Tranche-sur-Mer",
+      "postcode": "85180, 85360",
+      "departement": "Vendée",
+      "activity": "Exploitation d'un terrain de camping; location d'emplacements; location, vente de tentes, caravanes, Mobil homes, chalets et abris; fourniture de prestations para hôtelières; restauration et vente à emporter; toutes activités se rapportant aux loisirs et au tourisme.",
+      "judgment": "",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602382020",
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "A20260238596",
+      "date": "2026-12-11",
+      "kind": "sale",
+      "family": "Ventes et cessions",
+      "notice": "Avis initial",
+      "company": "MAVIJOTSUMI, SICOMA",
+      "town": "Lalley",
+      "postcode": "38930",
+      "departement": "Isère",
+      "activity": "Camping, snack-bar, hôtellerie de plein air.",
+      "judgment": "",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20260238596",
+      "first_seen": "2026-12-11"
+    },
+    {
       "id": "A202602373261",
       "date": "2026-12-10",
       "kind": "insolvency",
@@ -3901,5 +3946,5 @@
       "first_seen": "2026-10-02"
     }
   ],
-  "updated_at": "2026-12-10T22:32:21+00:00"
+  "updated_at": "2026-12-11T23:21:32+00:00"
 }
