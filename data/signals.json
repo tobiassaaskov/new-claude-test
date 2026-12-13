@@ -1,6 +1,111 @@
 {
   "signals": [
     {
+      "id": "A20260239252",
+      "date": "2026-12-13",
+      "kind": "sale",
+      "family": "Ventes et cessions",
+      "notice": "Avis initial",
+      "company": "SH VALENTINE, SHORET",
+      "town": "Marseille 2e Arrondissement, Marseille 12e Arrondissement",
+      "postcode": "13002, 13012",
+      "departement": "Bouches-du-Rhône",
+      "activity": "un fonds de commerce d’hôtel, classé en catégorie deux (2) étoiles des hôtels de tourisme comprenant 91 chambres, une réception, un ascenseur, salle de petit déjeuner, des locaux techniques, un logement mis à disposition du gérant-mandataire, parking",
+      "judgment": "",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20260239252",
+      "first_seen": "2026-12-13"
+    },
+    {
+      "id": "A202602391538",
+      "date": "2026-12-13",
+      "kind": "sale",
+      "family": "Ventes et cessions",
+      "notice": "Avis initial",
+      "company": "SOCIETE MESSINE D'HOTELLERIE, BKM METZ GARE",
+      "town": "Nîmes, Metz",
+      "postcode": "30900, 57000",
+      "departement": "Moselle",
+      "activity": "hotel meublé.",
+      "judgment": "",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602391538",
+      "first_seen": "2026-12-13"
+    },
+    {
+      "id": "A20260239954",
+      "date": "2026-12-13",
+      "kind": "sale",
+      "family": "Ventes et cessions",
+      "notice": "Avis initial",
+      "company": "JUVIA, FONTCAUDE GOLF ET RESORT",
+      "town": "Sète, Juvignac",
+      "postcode": "34200, 34990",
+      "departement": "Hérault",
+      "activity": "restaurant, bar, hôtels et hébergements similaires.",
+      "judgment": "",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20260239954",
+      "first_seen": "2026-12-13"
+    },
+    {
+      "id": "A202602393362",
+      "date": "2026-12-13",
+      "kind": "sale",
+      "family": "Ventes et cessions",
+      "notice": "Avis initial",
+      "company": "DFD HOSPITALITY, ALL HOTELS",
+      "town": "Gentilly",
+      "postcode": "94250",
+      "departement": "Val-de-Marne",
+      "activity": "hôtel meublé, restaurant",
+      "judgment": "",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602393362",
+      "first_seen": "2026-12-13"
+    },
+    {
+      "id": "A202602391904",
+      "date": "2026-12-13",
+      "kind": "sale",
+      "family": "Ventes et cessions",
+      "notice": "Avis initial",
+      "company": "LOVATO, Sébastien, PUPUCE",
+      "town": "Fontcouverte-la-Toussuire",
+      "postcode": "73300",
+      "departement": "Savoie",
+      "activity": "achat et vente de produits de boulangerie, viennoiseries et pâtisseries à partir de produits précuits, surgelés ou prêts à cuire, sans fabrication sur place, à l'exception des opérations de cuisson et de réchauffage. vente au détail de pains, viennoiseries, pâtisseries, sandwichs, plats préparés à e",
+      "judgment": "",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602391904",
+      "first_seen": "2026-12-13"
+    },
+    {
+      "id": "A202602391959",
+      "date": "2026-12-13",
+      "kind": "sale",
+      "family": "Ventes et cessions",
+      "notice": "Avis initial",
+      "company": "18E SENS, LES JARDINS DE MONTMARTRE",
+      "town": "Paris",
+      "postcode": "75018",
+      "departement": "Paris",
+      "activity": "Exploitation directe ou indirecte, gérance et gestion de tous fonds de commerce d'hôtel, d'hôtellerie, plus généralement, de tous établissements d'hébergement et d'accueil.",
+      "judgment": "",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602391959",
+      "first_seen": "2026-12-13"
+    },
+    {
+      "id": "A202602392348",
+      "date": "2026-12-13",
+      "kind": "sale",
+      "family": "Ventes et cessions",
+      "notice": "Avis initial",
+      "company": "IDESEA, L'EOLIENNE",
+      "town": "Bois-Guillaume, Rouxmesnil-Bouteilles",
+      "postcode": "76230, 76370",
+      "departement": "Seine-Maritime",
+      "activity": "hôtel restaurant",
+      "judgment": "",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602392348",
+      "first_seen": "2026-12-13"
+    },
+    {
       "id": "A20260238273",
       "date": "2026-12-11",
       "kind": "sale",
@@ -3946,5 +4051,5 @@
       "first_seen": "2026-10-02"
     }
   ],
-  "updated_at": "2026-12-12T22:02:05+00:00"
+  "updated_at": "2026-12-13T21:25:13+00:00"
 }
