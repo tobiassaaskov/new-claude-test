@@ -1,6 +1,96 @@
 {
   "signals": [
     {
+      "id": "A2026024121",
+      "date": "2026-12-16",
+      "kind": "sale",
+      "family": "Ventes et cessions",
+      "notice": "Avis initial",
+      "company": "SUMI, KOH NOÏ",
+      "town": "Antibes",
+      "postcode": "06600",
+      "departement": "Alpes-Maritimes",
+      "activity": "Directement ou indirectement, l'acquisition, la création, la location gérance, la prise à bail et l'exploitation de tous hôtels, restaurants, salons de thé, glaciers, bar, snack-bars, brasserie, article de souvenir.",
+      "judgment": "",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A2026024121",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "id": "A2026024150",
+      "date": "2026-12-16",
+      "kind": "sale",
+      "family": "Ventes et cessions",
+      "notice": "Avis initial",
+      "company": "CAFRAN, LE BIENVENU",
+      "town": "Nice",
+      "postcode": "06000",
+      "departement": "Alpes-Maritimes",
+      "activity": "hôtellerie meublée",
+      "judgment": "",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A2026024150",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "id": "A202602411338",
+      "date": "2026-12-16",
+      "kind": "sale",
+      "family": "Ventes et cessions",
+      "notice": "Avis initial",
+      "company": "SAS LA MAISON TOSCA, LE REFUGE",
+      "town": "Cordon",
+      "postcode": "74700",
+      "departement": "Haute-Savoie",
+      "activity": "La société a pour objet, en France et à l'étranger, l'acquisition et l'exploitation, directe ou indirecte, de tous fonds de commerce d'hôtellerie, restauration, bar, café, débit de boissons, ainsi que toutes activités d'hébergement, de restauration, de réception et d'organisation d'évènements. Elle ",
+      "judgment": "",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602411338",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "id": "A202602412084",
+      "date": "2026-12-16",
+      "kind": "sale",
+      "family": "Ventes et cessions",
+      "notice": "Avis initial",
+      "company": "CLETHI, CAMPING DE LA RIVE",
+      "town": "Notre-Dame-de-Monts",
+      "postcode": "85690",
+      "departement": "Vendée",
+      "activity": "L'exploitation de campings, l'activité d'hôtellerie de plein air et de para-hôtellerie ; la location de tentes, caravanes ; restaurant, bar, crêperie, alimentation générale ; la vente de Mobil-homes, abris de jardin, terrasses, chalets, habitations légères de loisirs et de tous mobiliers et accessoi",
+      "judgment": "",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602412084",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "id": "A202602411336",
+      "date": "2026-12-16",
+      "kind": "sale",
+      "family": "Ventes et cessions",
+      "notice": "Avis initial",
+      "company": "LA CABANE DES PRAZ, LE BIRDIE",
+      "town": "Chamonix-Mont-Blanc",
+      "postcode": "74400",
+      "departement": "Haute-Savoie",
+      "activity": "L'exploitation de tous hôtels, bars, restaurants, discothèques, cabarets, l'activité de traiteur, vente à emporter, L'exploitation de tout salon de thé, la vente de tous produits alimentaires ou non alimentaires, L'achat, la vente, la location de tous biens immobiliers ou mobiliers, la location meub",
+      "judgment": "",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602411336",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "id": "A202602412162",
+      "date": "2026-12-16",
+      "kind": "sale",
+      "family": "Ventes et cessions",
+      "notice": "Avis initial",
+      "company": "LNA HOSPITALITY, COLINEAUX, Colette",
+      "town": "Milly-la-Forêt",
+      "postcode": "91490",
+      "departement": "Essonne",
+      "activity": "hôtel - bar - restaurant",
+      "judgment": "",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602412162",
+      "first_seen": "2026-12-16"
+    },
+    {
       "id": "A20260240803",
       "date": "2026-12-15",
       "kind": "sale",
@@ -4096,5 +4186,5 @@
       "first_seen": "2026-10-02"
     }
   ],
-  "updated_at": "2026-12-16T02:15:16+00:00"
+  "updated_at": "2026-12-16T17:08:27+00:00"
 }
