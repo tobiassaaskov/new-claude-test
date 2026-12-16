@@ -1,6 +1,51 @@
 {
   "signals": [
     {
+      "id": "A20260240803",
+      "date": "2026-12-15",
+      "kind": "sale",
+      "family": "Ventes et cessions",
+      "notice": "Avis initial",
+      "company": "EURL SAINT-ALBAN, MOTIPH.NA",
+      "town": "Nézignan-l'Évêque",
+      "postcode": "34120",
+      "departement": "Hérault",
+      "activity": "exploitation d'hôtels, restaurants, chambres d'hôtes et hébergements similaires, prestations de nature para hôtelière",
+      "judgment": "",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20260240803",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "id": "A202602401391",
+      "date": "2026-12-15",
+      "kind": "sale",
+      "family": "Ventes et cessions",
+      "notice": "Avis initial",
+      "company": "LES 3 F, LA CLOCHE D'OR",
+      "town": "Verdun",
+      "postcode": "55100",
+      "departement": "Meuse",
+      "activity": "L'exploitation de tous fonds de commerce d'hôtellerie, de restauration traditionnelle, de brasserie, de café et de bar, la préparation et la vente de boissons et plats à consommer sur place ou à emporter. L'organisation de séminaires et évènements",
+      "judgment": "",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602401391",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "id": "A202602401036",
+      "date": "2026-12-15",
+      "kind": "sale",
+      "family": "Ventes et cessions",
+      "notice": "Avis initial",
+      "company": "LE CLAVELIN, AU PETIT VICTORIEN",
+      "town": "Dole, Château-Chalon",
+      "postcode": "39100, 39210",
+      "departement": "Jura",
+      "activity": "Le fonds de commerce d'exploitation de chambres d'hôtes, gîtes, location de logements meublés et toutes prestations para-hôtelières annexes, restauration et bar à vins, achat et vente de produits régionaux, souvenirs.",
+      "judgment": "",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602401036",
+      "first_seen": "2026-12-16"
+    },
+    {
       "id": "A20260239252",
       "date": "2026-12-13",
       "kind": "sale",
@@ -4051,5 +4096,5 @@
       "first_seen": "2026-10-02"
     }
   ],
-  "updated_at": "2026-12-15T01:29:34+00:00"
+  "updated_at": "2026-12-16T02:15:16+00:00"
 }
