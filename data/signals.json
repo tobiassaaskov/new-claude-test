@@ -1,6 +1,66 @@
 {
   "signals": [
     {
+      "id": "A202602423068",
+      "date": "2026-12-17",
+      "kind": "insolvency",
+      "family": "Procédures collectives",
+      "notice": "Avis initial",
+      "company": "L HOTELIERE DE MENAGE",
+      "town": "Le Vésinet",
+      "postcode": "78110",
+      "departement": "Yvelines",
+      "activity": "",
+      "judgment": "Dépôt de l'état des créances",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602423068",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "A20260242948",
+      "date": "2026-12-17",
+      "kind": "sale",
+      "family": "Ventes et cessions",
+      "notice": "Avis initial",
+      "company": "SENETONNE, LE NOCHER, Jean-Pierre",
+      "town": "Locmariaquer",
+      "postcode": "56740",
+      "departement": "Morbihan",
+      "activity": "Hôtel. Restaurant, Crêperie, dégustation. Bar (licence IV.",
+      "judgment": "",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20260242948",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "A202602421447",
+      "date": "2026-12-17",
+      "kind": "sale",
+      "family": "Ventes et cessions",
+      "notice": "Avis initial",
+      "company": "ALPHA, MJU",
+      "town": "Epagny Metz-Tessy",
+      "postcode": "74330",
+      "departement": "Haute-Savoie",
+      "activity": "Exploitation de tout établissement hôtelier ou para hôtelier, prise de participations ou d'intérêts dans toutes sociétés civiles, commerciales, industrielles et financières, acquisition de valeurs mobilières de toutes nature, gestion de participations.",
+      "judgment": "",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602421447",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "A202602421120",
+      "date": "2026-12-17",
+      "kind": "sale",
+      "family": "Ventes et cessions",
+      "notice": "Avis initial",
+      "company": "CEMALONA, AJAS",
+      "town": "Saint-Jean-Pied-de-Port",
+      "postcode": "64220",
+      "departement": "Pyrénées-Atlantiques",
+      "activity": "l'exploitation de tout fonds de commerce d'hôtel, bar, restaurant, café et toutes autres activités similaires. - la location de salles - activité de consigne d'objets divers, et notamment de bagages",
+      "judgment": "",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602421120",
+      "first_seen": "2026-12-17"
+    },
+    {
       "id": "A2026024121",
       "date": "2026-12-16",
       "kind": "sale",
@@ -4186,5 +4246,5 @@
       "first_seen": "2026-10-02"
     }
   ],
-  "updated_at": "2026-12-16T17:08:27+00:00"
+  "updated_at": "2026-12-17T12:56:10+00:00"
 }
