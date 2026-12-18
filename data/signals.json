@@ -1,6 +1,66 @@
 {
   "signals": [
     {
+      "id": "A202602433441",
+      "date": "2026-12-18",
+      "kind": "insolvency",
+      "family": "Procédures collectives",
+      "notice": "Avis initial",
+      "company": "HOTEL LE COMMERCE",
+      "town": "Bellegarde",
+      "postcode": "45270",
+      "departement": "Loiret",
+      "activity": "",
+      "judgment": "Jugement de clôture pour insuffisance d'actif",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602433441",
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "A202602433939",
+      "date": "2026-12-18",
+      "kind": "insolvency",
+      "family": "Procédures collectives",
+      "notice": "Avis initial",
+      "company": "MAISON ALBAR HOTELS L'IMPERATOR",
+      "town": "Paris",
+      "postcode": "75008",
+      "departement": "Paris",
+      "activity": "",
+      "judgment": "Jugement d'ouverture d'une procédure de redressement judiciaire",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602433939",
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "A202602433609",
+      "date": "2026-12-18",
+      "kind": "insolvency",
+      "family": "Procédures collectives",
+      "notice": "Avis initial",
+      "company": "HOTEL ARCOMBELLE",
+      "town": "Montigny-le-Roi",
+      "postcode": "52140",
+      "departement": "Haute-Marne",
+      "activity": "",
+      "judgment": "Jugement d'ouverture de liquidation judiciaire",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602433609",
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "A202602432070",
+      "date": "2026-12-18",
+      "kind": "sale",
+      "family": "Ventes et cessions",
+      "notice": "Avis initial",
+      "company": "SHIV, 14INVEST",
+      "town": "Épinal",
+      "postcode": "88000",
+      "departement": "Vosges",
+      "activity": "fonds de commerce d'hôtel",
+      "judgment": "",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602432070",
+      "first_seen": "2026-12-18"
+    },
+    {
       "id": "A202602423068",
       "date": "2026-12-17",
       "kind": "insolvency",
@@ -4246,5 +4306,5 @@
       "first_seen": "2026-10-02"
     }
   ],
-  "updated_at": "2026-12-17T12:56:10+00:00"
+  "updated_at": "2026-12-18T12:37:06+00:00"
 }
