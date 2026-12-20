@@ -1,6 +1,66 @@
 {
   "signals": [
     {
+      "id": "A202602442152",
+      "date": "2026-12-20",
+      "kind": "sale",
+      "family": "Ventes et cessions",
+      "notice": "Avis rectificatif",
+      "company": "SARL AUREA, BACOUREST",
+      "town": "Cotignac, Correns",
+      "postcode": "83570",
+      "departement": "Var",
+      "activity": "restauration, hôtellerie",
+      "judgment": "",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602442152",
+      "first_seen": "2026-12-20"
+    },
+    {
+      "id": "A20260244307",
+      "date": "2026-12-20",
+      "kind": "sale",
+      "family": "Ventes et cessions",
+      "notice": "Avis initial",
+      "company": "HOTEL ET RESTAURANT LE TROPICANA, TYTGAT, Eric Denis",
+      "town": "Douville",
+      "postcode": "24140",
+      "departement": "Dordogne",
+      "activity": "hôtel, bar, restaurant, réceptions, séminaires, mariages, et activités connexes.",
+      "judgment": "",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20260244307",
+      "first_seen": "2026-12-20"
+    },
+    {
+      "id": "A202602442258",
+      "date": "2026-12-20",
+      "kind": "sale",
+      "family": "Ventes et cessions",
+      "notice": "Avis initial",
+      "company": "BELENOS AQUA FAMILY, BELENOS AQUA",
+      "town": "Baccarat, Saint-Michel-sur-Meurthe",
+      "postcode": "54120, 88470",
+      "departement": "Vosges",
+      "activity": "achat vente importation exportation et commercialisation de matériel de piscine de toute nature et de bassin aquatique de tout type (eau douce, eau chlorée, eau salé, etc) et en particulier d'équipements et éclairages pour piscines publiques et centres aquatiques, piscines privées, piscines d'hôtels",
+      "judgment": "",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602442258",
+      "first_seen": "2026-12-20"
+    },
+    {
+      "id": "A20260244377",
+      "date": "2026-12-20",
+      "kind": "sale",
+      "family": "Ventes et cessions",
+      "notice": "Avis initial",
+      "company": "OKINE, BRUMA",
+      "town": "Lyon, Valence",
+      "postcode": "69001, 26000",
+      "departement": "Drôme",
+      "activity": "Exploitation d'un hôtel - restaurant, sans vente de boissons alcoolisées.",
+      "judgment": "",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20260244377",
+      "first_seen": "2026-12-20"
+    },
+    {
       "id": "A202602433441",
       "date": "2026-12-18",
       "kind": "insolvency",
@@ -4306,5 +4366,5 @@
       "first_seen": "2026-10-02"
     }
   ],
-  "updated_at": "2026-12-19T11:57:07+00:00"
+  "updated_at": "2026-12-20T12:05:13+00:00"
 }
