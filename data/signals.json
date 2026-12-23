@@ -1,6 +1,21 @@
 {
   "signals": [
     {
+      "id": "A202602462596",
+      "date": "2026-12-23",
+      "kind": "insolvency",
+      "family": "Procédures collectives",
+      "notice": "Avis initial",
+      "company": "HOTELOP LES DRYADES",
+      "town": "Pouligny-Notre-Dame",
+      "postcode": "36160",
+      "departement": "Indre",
+      "activity": "",
+      "judgment": "Jugement d'ouverture d'une procédure de sauvegarde",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602462596",
+      "first_seen": "2026-12-23"
+    },
+    {
       "id": "A202602454478",
       "date": "2026-12-22",
       "kind": "sale",
@@ -4546,5 +4561,5 @@
       "first_seen": "2026-10-02"
     }
   ],
-  "updated_at": "2026-12-22T13:54:46+00:00"
+  "updated_at": "2026-12-23T13:40:26+00:00"
 }
