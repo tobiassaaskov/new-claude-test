@@ -1,6 +1,36 @@
 {
   "signals": [
     {
+      "id": "A202602472925",
+      "date": "2026-12-24",
+      "kind": "sale",
+      "family": "Ventes et cessions",
+      "notice": "Avis initial",
+      "company": "KILLA TABLE EQUATORIENNE, LE MOLIERE",
+      "town": "Avignon",
+      "postcode": "84000",
+      "departement": "Vaucluse",
+      "activity": "exploitation de tout fonds de commerce de restaurant bar brasserie hotel traiteur salon de thé",
+      "judgment": "",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602472925",
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "A20260247692",
+      "date": "2026-12-24",
+      "kind": "sale",
+      "family": "Ventes et cessions",
+      "notice": "Avis initial",
+      "company": "LE CLAMADOR, LES QUATRE VENTS",
+      "town": "Saintes-Maries-de-la-Mer, Aigues-Mortes",
+      "postcode": "13460, 30220",
+      "departement": "Gard",
+      "activity": "Un fonds de commerce de hôtel composé de 20 chambres, accueil, piscine, parkings, studio et appartement classé dans la catégorie hôtel de tourisme 3 étoiles.",
+      "judgment": "",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20260247692",
+      "first_seen": "2026-12-24"
+    },
+    {
       "id": "A202602462596",
       "date": "2026-12-23",
       "kind": "insolvency",
@@ -4561,5 +4591,5 @@
       "first_seen": "2026-10-02"
     }
   ],
-  "updated_at": "2026-12-23T13:40:26+00:00"
+  "updated_at": "2026-12-24T13:45:50+00:00"
 }
