@@ -1,6 +1,96 @@
 {
   "signals": [
     {
+      "id": "A202602481120",
+      "date": "2026-12-26",
+      "kind": "insolvency",
+      "family": "Procédures collectives",
+      "notice": "Avis initial",
+      "company": "HOTEL CASTILLON DES BAUX",
+      "town": "Saint-André-de-Corcy",
+      "postcode": "01390",
+      "departement": "Ain",
+      "activity": "",
+      "judgment": "Jugement d'ouverture de liquidation judiciaire",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602481120",
+      "first_seen": "2026-12-26"
+    },
+    {
+      "id": "A202602482387",
+      "date": "2026-12-26",
+      "kind": "insolvency",
+      "family": "Procédures collectives",
+      "notice": "Avis initial",
+      "company": "HOTEL VOLTAIRE BASTILLE",
+      "town": "Paris",
+      "postcode": "75011",
+      "departement": "Paris",
+      "activity": "",
+      "judgment": "Jugement de clôture pour insuffisance d'actif",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602482387",
+      "first_seen": "2026-12-26"
+    },
+    {
+      "id": "A20260248495",
+      "date": "2026-12-26",
+      "kind": "sale",
+      "family": "Ventes et cessions",
+      "notice": "Avis initial",
+      "company": "AH HOTEL 21, SAINT GENIS SO ECO",
+      "town": "Paris, Saint-Genis-Laval",
+      "postcode": "75008, 69230",
+      "departement": "Rhône",
+      "activity": "Hôtellerie - exploitation d'un fonds de commerce d'hôtel",
+      "judgment": "",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20260248495",
+      "first_seen": "2026-12-26"
+    },
+    {
+      "id": "A20260248595",
+      "date": "2026-12-26",
+      "kind": "sale",
+      "family": "Ventes et cessions",
+      "notice": "Avis initial",
+      "company": "CRAFT MIROMESNIL, HOTEL LEEV MIROMESNIL",
+      "town": "Paris",
+      "postcode": "75011, 75008",
+      "departement": "Paris",
+      "activity": "Fonds de commerce d'hôtel sous l'enseigne HOTEL LEEV MIROMESNIL & SPA",
+      "judgment": "",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20260248595",
+      "first_seen": "2026-12-26"
+    },
+    {
+      "id": "A20260248835",
+      "date": "2026-12-26",
+      "kind": "sale",
+      "family": "Ventes et cessions",
+      "notice": "Avis initial",
+      "company": "SARL DU CENTRE, LA SALAMANDRE",
+      "town": "Étretat",
+      "postcode": "76790",
+      "departement": "Seine-Maritime",
+      "activity": "L'exploitation par tous moyens de tous fonds de commerce de restauration, d'hôtellerie, de bar brasserie",
+      "judgment": "",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20260248835",
+      "first_seen": "2026-12-26"
+    },
+    {
+      "id": "A202602481410",
+      "date": "2026-12-26",
+      "kind": "insolvency",
+      "family": "Procédures collectives",
+      "notice": "Avis initial",
+      "company": "Restaurant Nouvel Hôtel - Les Jeunes Chefs",
+      "town": "Saillans",
+      "postcode": "26340",
+      "departement": "Drôme",
+      "activity": "",
+      "judgment": "Liste des créances nées après le jugement d'ouverture d'une procédure de liquidation judiciaire",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602481410",
+      "first_seen": "2026-12-26"
+    },
+    {
       "id": "A202602472925",
       "date": "2026-12-24",
       "kind": "sale",
@@ -4591,5 +4681,5 @@
       "first_seen": "2026-10-02"
     }
   ],
-  "updated_at": "2026-12-25T13:39:12+00:00"
+  "updated_at": "2026-12-26T12:55:32+00:00"
 }
