@@ -1,6 +1,111 @@
 {
   "signals": [
     {
+      "id": "A202602494437",
+      "date": "2026-12-28",
+      "kind": "insolvency",
+      "family": "Procédures collectives",
+      "notice": "Avis initial",
+      "company": "SOCIETE HOTELIERE DE PRESLE",
+      "town": "Distré",
+      "postcode": "49400",
+      "departement": "Maine-et-Loire",
+      "activity": "",
+      "judgment": "Jugement d'ouverture d'une procédure de redressement judiciaire",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602494437",
+      "first_seen": "2026-12-28"
+    },
+    {
+      "id": "A20260249430",
+      "date": "2026-12-28",
+      "kind": "sale",
+      "family": "Ventes et cessions",
+      "notice": "Avis initial",
+      "company": "YLLEROD, LE MARTRAY",
+      "town": "Ars-en-Ré",
+      "postcode": "17590",
+      "departement": "Charente-Maritime",
+      "activity": "toutes opérations de nature commerciale se rapportant à la création l acquisition l exploitation de ts fonds de commerce d'hôtel restaurant débit de boissons avec grande licence vente à emporter négoce de vins et spiritueux et tous accessoires idées cadeaux produits régionaux épicerie fine toute act",
+      "judgment": "",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20260249430",
+      "first_seen": "2026-12-28"
+    },
+    {
+      "id": "A202602493246",
+      "date": "2026-12-28",
+      "kind": "sale",
+      "family": "Ventes et cessions",
+      "notice": "Avis initial",
+      "company": "HOTEL NIORT CHAURAY, SEH PC NIORT",
+      "town": "Bordeaux, Niort",
+      "postcode": "33000, 79000",
+      "departement": "Deux-Sèvres",
+      "activity": "hotellerie",
+      "judgment": "",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602493246",
+      "first_seen": "2026-12-28"
+    },
+    {
+      "id": "A202602494525",
+      "date": "2026-12-28",
+      "kind": "insolvency",
+      "family": "Procédures collectives",
+      "notice": "Avis initial",
+      "company": "ORISSE HOTEL",
+      "town": "Gerzat",
+      "postcode": "63360",
+      "departement": "Puy-de-Dôme",
+      "activity": "",
+      "judgment": "Jugement d'ouverture d'une procédure de redressement judiciaire",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602494525",
+      "first_seen": "2026-12-28"
+    },
+    {
+      "id": "A20260249102",
+      "date": "2026-12-28",
+      "kind": "sale",
+      "family": "Ventes et cessions",
+      "notice": "Avis initial",
+      "company": "HÔTEL DE FRANCE TERGNIER, ROYAL HAVELI",
+      "town": "Tergnier",
+      "postcode": "02700",
+      "departement": "Aisne",
+      "activity": "hôtel - restaurant",
+      "judgment": "",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20260249102",
+      "first_seen": "2026-12-28"
+    },
+    {
+      "id": "A202602494523",
+      "date": "2026-12-28",
+      "kind": "insolvency",
+      "family": "Procédures collectives",
+      "notice": "Avis initial",
+      "company": "Hôtel Zénith d'Auvergne",
+      "town": "Coudes",
+      "postcode": "63114",
+      "departement": "Puy-de-Dôme",
+      "activity": "",
+      "judgment": "Jugement d'ouverture de liquidation judiciaire",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602494523",
+      "first_seen": "2026-12-28"
+    },
+    {
+      "id": "A202602493291",
+      "date": "2026-12-28",
+      "kind": "sale",
+      "family": "Ventes et cessions",
+      "notice": "Avis initial",
+      "company": "Nouvel Hôtel de France, VICTORIA",
+      "town": "Saint-Maximin-la-Sainte-Baume",
+      "postcode": "83470",
+      "departement": "Var",
+      "activity": "exploitation d'un hôtel",
+      "judgment": "",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602493291",
+      "first_seen": "2026-12-28"
+    },
+    {
       "id": "A202602481120",
       "date": "2026-12-26",
       "kind": "insolvency",
@@ -4681,5 +4786,5 @@
       "first_seen": "2026-10-02"
     }
   ],
-  "updated_at": "2026-12-27T13:07:12+00:00"
+  "updated_at": "2026-12-28T16:29:11+00:00"
 }
