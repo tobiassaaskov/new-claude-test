@@ -1,6 +1,81 @@
 {
   "signals": [
     {
+      "id": "A20260251604",
+      "date": "2026-12-31",
+      "kind": "sale",
+      "family": "Ventes et cessions",
+      "notice": "Avis initial",
+      "company": "ADHAMA, ETESIA",
+      "town": "Bussières, Feurs",
+      "postcode": "42510, 42110",
+      "departement": "Loire",
+      "activity": "Hôtel et bar.",
+      "judgment": "",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20260251604",
+      "first_seen": "2026-12-31"
+    },
+    {
+      "id": "A20260251201",
+      "date": "2026-12-31",
+      "kind": "sale",
+      "family": "Ventes et cessions",
+      "notice": "Avis initial",
+      "company": "LE ST JACQUES, MDPH SAINT JACQUES",
+      "town": "Collonges-la-Rouge",
+      "postcode": "19500",
+      "departement": "Corrèze",
+      "activity": "hôtellerie, restauration, limonade, bar (licence i v), organisation de séminaires, banquets, location de salles",
+      "judgment": "",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20260251201",
+      "first_seen": "2026-12-31"
+    },
+    {
+      "id": "A20260251793",
+      "date": "2026-12-31",
+      "kind": "sale",
+      "family": "Ventes et cessions",
+      "notice": "Avis initial",
+      "company": "BUSINESS PROFILERS, BUSINESS PREMIUM",
+      "town": "Chantilly",
+      "postcode": "60500",
+      "departement": "Oise",
+      "activity": "éléments relatifs à l'activité commerciale de marketing hôtelier",
+      "judgment": "",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20260251793",
+      "first_seen": "2026-12-31"
+    },
+    {
+      "id": "A202602511172",
+      "date": "2026-12-31",
+      "kind": "sale",
+      "family": "Ventes et cessions",
+      "notice": "Avis initial",
+      "company": "PIERRES ET VIGNES - THE SAVIGNY, LE SAVIGNY",
+      "town": "Blacé",
+      "postcode": "69460",
+      "departement": "Rhône",
+      "activity": "Hôtel-restaurant",
+      "judgment": "",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602511172",
+      "first_seen": "2026-12-31"
+    },
+    {
+      "id": "A202602511213",
+      "date": "2026-12-31",
+      "kind": "sale",
+      "family": "Ventes et cessions",
+      "notice": "Avis initial",
+      "company": "ADVIPULSE, DUGAST, Loetitia, Andrée, Angélina, FARJOU",
+      "town": "Paris, Samoëns",
+      "postcode": "75016, 74340",
+      "departement": "Haute-Savoie",
+      "activity": "Hôtel-Restaurant.",
+      "judgment": "",
+      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602511213",
+      "first_seen": "2026-12-31"
+    },
+    {
       "id": "A202602503113",
       "date": "2026-12-30",
       "kind": "sale",
@@ -4694,37 +4769,7 @@
       "judgment": "",
       "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20260189300",
       "first_seen": "2026-10-02"
-    },
-    {
-      "id": "A202601882263",
-      "date": "2026-10-01",
-      "kind": "insolvency",
-      "family": "Procédures collectives",
-      "notice": "Avis initial",
-      "company": "MG HOTELLERIE",
-      "town": "Paris",
-      "postcode": "75017",
-      "departement": "Paris",
-      "activity": "",
-      "judgment": "Dépôt de l'état des créances",
-      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202601882263",
-      "first_seen": "2026-10-02"
-    },
-    {
-      "id": "A20260188227",
-      "date": "2026-10-01",
-      "kind": "sale",
-      "family": "Ventes et cessions",
-      "notice": "Avis initial",
-      "company": "HOTELIA GESTION, ALESOTEL",
-      "town": "Alès",
-      "postcode": "30100",
-      "departement": "Gard",
-      "activity": "L'acquisition, la création, l'exploitation de tous fonds de commerce d'hôtellerie",
-      "judgment": "",
-      "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20260188227",
-      "first_seen": "2026-10-02"
     }
   ],
-  "updated_at": "2026-12-30T14:13:20+00:00"
+  "updated_at": "2026-12-31T14:26:34+00:00"
 }
